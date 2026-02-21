@@ -1,0 +1,11 @@
+# OCR engines
+# PaddlePaddle 3.3+ has a CPU/oneDNN bug on Windows; use 3.2.2 until fixed
+paddlepaddle==3.2.2
+paddleocr>=2.7.0
+easyocr>=1.7.0
+pytesseract>=0.3.10
+Pillow>=10.0.0
+opencv-python-headless>=4.8.0
+numpy>=1.24.0
+# For run_paddleocr.py PDF support (page → image)
+pymupdf>=1.24.0
